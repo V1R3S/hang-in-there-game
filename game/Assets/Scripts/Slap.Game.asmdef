@@ -1,0 +1,1 @@
+{ "name": "Slap.Game", "rootNamespace": "Slap", "references": ["Slap.Core", "UnityEngine.UI", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Core.Runtime"], "autoReferenced": true, "allowUnsafeCode": false }

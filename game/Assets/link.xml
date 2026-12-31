@@ -1,0 +1,4 @@
+<linker>
+  <!-- the tuning panel changes these numbers by name -->
+  <assembly fullname="Slap.Core"><type fullname="Slap.TuningData" preserve="all"/></assembly>
+</linker>

@@ -1,0 +1,9 @@
+; The tower in the main menu. One block per row: x y width height of the front face, in pixels of the 720 x 1280 screen (y goes down).
+; The stickman stands on the block marked with *.  After a change run tools/make.
+44 1180 296 120
+352 1190 290 110
+92 1062 212 112
+330 1078 150 106 *
+506 1040 128 144
+120 960 128 96
+540 956 84 78
