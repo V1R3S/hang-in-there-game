@@ -35,4 +35,4 @@ To open it, add the folder `game` in Unity Hub and open `Assets/Scenes`. The dra
 
 ## Who made it
 
-Idea, rules and direction: Khaled Alkhawaldeh. The code and the pen tool that draws every picture were made with Claude (Anthropic) in Claude Code.
+Idea, rules and direction: Khaled Alkhawaldeh. The code and the pen tool that draws every picture were made with Claude (Anthropic) in Claude Code. The sound effects and the notes of the music were made with ChatGPT (OpenAI).
