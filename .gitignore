@@ -10,7 +10,7 @@ game/*.sln
 game/*.slnx
 game/.vs/
 builds/
-audio/
+/audio/
 tools/.venv/
 tools/out/
 tools/sim/bin/
